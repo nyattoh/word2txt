@@ -1,0 +1,6 @@
+# Exclude local test artifacts
+testdata/
+
+# Common OS cruft
+Thumbs.db
+.DS_Store
